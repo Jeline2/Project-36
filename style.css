@@ -1,0 +1,132 @@
+body {
+    font-family: 'open Sans' sans-serif;
+    background-color: black;
+}
+
+#container {
+    width: 1000px;
+    height: 550px;
+    background-image: url(x.jpg);
+    margin: 20 auto;
+}
+
+#calculator {
+    width: 320px;
+    height: 550px;
+    background-color: beige;
+    margin: 0 auto;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0.2), 0 6px 20px 0 rgb(0, 0, 0.10);
+}
+
+#keyboard {
+    height: 420px;
+}
+
+.operator,
+.number,
+.empty {
+    width: 50px;
+    height: 50px;
+    margin: 15px;
+    float: left;
+    border-radius: 50px;
+    border-weight: bold;
+    font-size: 15px;
+}
+
+.number,
+.empty {
+    background-color: beige;
+}
+
+.number,
+.operator {
+    cursor: pointer;
+}
+
+.operator:active,
+.number:active {
+    font-size: 13px;
+}
+
+.operator:focus,
+.number:focus,
+.empty:focus {
+    outline: 0px;
+}
+
+#result {
+    height: 120px;
+}
+
+#history {
+    text-align: right;
+    height: 22px;
+    margin: 0 20px;
+    padding-top: 20px;
+    font-size: 15px;
+    color: grey;
+}
+
+#output {
+    text-align: right;
+    height: 60px;
+    margin: 10 20px;
+    font-size: 30px;
+}
+
+button:nth-child(1) {
+    font-size: 20px;
+    background-color: rgb(235, 193, 135);
+}
+
+button:nth-child(2) {
+    font-size: 20px;
+    background-color: rgb(200, 215, 243);
+}
+
+button:nth-child(3) {
+    font-size: 20px;
+    background-color: rgb(197, 135, 235);
+}
+
+button:nth-child(4) {
+    font-size: 20px;
+    background-color: rgb(177, 235, 135);
+}
+
+button:nth-child(5) {
+    font-size: 20px;
+    background-color: skyblue;
+}
+
+button:nth-child(9) {
+    font-size: 20px;
+    background-color: palegreen;
+}
+
+button:nth-child(13) {
+    font-size: 20px;
+    background-color: rgb(255, 255, 138);
+}
+
+button:nth-child(17) {
+    font-size: 20px;
+    background-color: rgb(235, 135, 135);
+}
+
+button:nth-child(18) {
+    font-size: 20px;
+    background-color: rgb(235, 222, 135);
+}
+
+button:nth-child(20) {
+    font-size: 20px;
+    background-color: rgb(175, 235, 135);
+}
+
+button:nth-child(21) {
+    font-size: 20px;
+    background-color: rgb(235, 135, 203);
+}
